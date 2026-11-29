@@ -5,7 +5,7 @@ created_at: 2025-11-07T04:55:02Z
 updated_at: 2025-11-07T04:55:02Z
 labels: ["auto-export"]
 url: https://github.com/sabryyoussef/error_reporting_test/issues/21
-converted_at: 2026-11-29T00:01:08.989Z
+converted_at: 2026-11-29T06:00:53.829Z
 ---
 
 # CI test: trigger convert-issues workflow
